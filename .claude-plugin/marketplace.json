@@ -1,0 +1,17 @@
+{
+  "name": "avastha",
+  "owner": {
+    "name": "Avastha"
+  },
+  "metadata": {
+    "description": "Avastha plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "avastha",
+      "source": "./plugins/avastha",
+      "description": "Estimate what a coding task will cost on each Claude model and effort, and lock a fixed price.",
+      "version": "0.6.1"
+    }
+  ]
+}

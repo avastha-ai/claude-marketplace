@@ -1,0 +1,27 @@
+{
+  "description": "Avastha answers 'price this:', 'fixed', the Lock steps and price alerts before any model is called.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/hook.mjs\" --prompt",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/hook.mjs\" --session-end",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

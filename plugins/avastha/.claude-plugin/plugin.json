@@ -1,0 +1,7 @@
+{
+  "name": "avastha",
+  "version": "0.6.1",
+  "description": "Estimate what a coding task will cost on each Claude model and effort, and lock a fixed price.",
+  "author": { "name": "Avastha" },
+  "homepage": "https://avastha.dev"
+}
