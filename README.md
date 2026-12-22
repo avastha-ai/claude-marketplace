@@ -15,3 +15,7 @@ claude plugin marketplace add Avastha-AI/claude-marketplace && claude plugin ins
 ```sh
 claude plugin marketplace update avastha && claude plugin update avastha@avastha
 ```
+
+## Report a problem
+
+Avastha is in beta. If something goes wrong, ask Claude Code to **report a problem to Avastha** in the chat where it happened, or email [feedback@avastha.dev](mailto:feedback@avastha.dev).
